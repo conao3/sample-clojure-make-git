@@ -1,4 +1,8 @@
-# sample-clojure-make-git
+<p align="center"><img src="docs/assets/banner.png" alt="sample-clojure-make-git: A minimal Git written in Clojure to help you learn how Git works inside" width="880"></p>
+<p align="center"><strong>A minimal Git written in Clojure to help you learn how Git works inside</strong></p>
+<p align="center"><a href="https://github.com/conao3/sample-clojure-make-git/stargazers"><img src="https://img.shields.io/github/stars/conao3/sample-clojure-make-git?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#features">Features</a> | <a href="#getting-started">Getting Started</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+<h1>sample-clojure-make-git</h1>
 
 A minimal Git implementation written in Clojure, designed as a learning project for understanding Git internals.
 
