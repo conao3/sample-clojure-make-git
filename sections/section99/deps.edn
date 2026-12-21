@@ -1,6 +1,6 @@
 {:deps
  {org.clojure/clojure {:mvn/version "1.12.8"}
-  babashka/fs {:mvn/version "0.5.34"}
+  babashka/fs {:mvn/version "0.5.35"}
   org.clj-commons/digest {:mvn/version "1.4.100"}
   com.github.clj-easy/graal-build-time {:mvn/version "1.0.6"}}
 
